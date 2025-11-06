@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zain's Portfolio</title>
+    <meta name="description" content="Portfolio of Zain Tahir — Front‑end Web Developer skilled in HTML, CSS, Bootstrap, and JavaScript. Explore projects, skills, and contact details." />
+    <link rel="icon" type="image/png" href="favicon/Gemini_Generated_Image_x65f8ex65f8ex65f-removebg-preview.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- AOS animation library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@^2.3.4/dist/aos.css" />
+    <!-- Custom styles should load last to override framework defaults -->
+    <link rel="stylesheet" href="pf.css">
+    <style>
+        .skill-card.visible {
+            animation: fadeInUp 1s ease-in forwards;
+        }
+    </style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header>
+    <nav id="navbar" class="navbar navbar-expand-lg shadow">
+      <div class="container-fluid">
+        <div class="social-link d-flex">
+                <a href="https://www.linkedin.com/in/zaintahir8500/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/_zain_tahir_?igsh=MTd5Z3F1MmR2ZWQ0MA==H" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://github.com/Zaini8500" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:zaintahir7000@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <button class="navbar-toggler ms-auto collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+             <div class="burger"><span></span><span></span><span></span></div></button>
+            <div class="collapse navbar-collapse menu" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#project-sec">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#resume" target="_blank" rel="noopener noreferrer">Resume</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact-sec">Contact</a></li>
+                </ul>
+                <button id="themeToggle" class="btn btn-outline-light ms-lg-3 mt-2 mt-lg-0 theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+                    <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+    <section id="home">
+        <div class="container home-container">
+            <div class="content">
+                <h1 class="title">Zain Tahir,  I'm a <span class="text"></span></h1>
+                <div class="hero-animation">
+                    <div class="animated-developer">
+                        <div class="code-editor">
+                            <div class="editor-header">
+                                <div class="editor-buttons">
+                                    <span class="btn-close"></span>
+                                    <span class="btn-minimize"></span>
+                                    <span class="btn-maximize"></span>
+                                </div>
+                                <div class="editor-title">portfolio.js</div>
+                            </div>
+                            <div class="editor-content">
+                                <div class="code-line">
+                                    <span class="code-keyword">const</span> 
+                                    <span class="code-variable">developer</span> = {
+                                </div>
+                                <div class="code-line indent">
+                                    <span class="code-property">name</span>: 
+                                    <span class="code-string">'Zain Tahir'</span>,
+                                </div>
+                                <div class="code-line indent">
+                                    <span class="code-property">skills</span>: [
+                                    <span class="code-string">'HTML'</span>, 
+                                    <span class="code-string">'CSS'</span>,
+                                    <span class="code-string">'Tailwind CSS'</span>, 
+                                    <span class="code-string">'JS'</span>
+                                    <span class="code-string">'React.Js'</span>
+                                    <span class="code-string">'Node.Js'</span>
+                                    <span class="code-string">'MongoDB'</span>
+                                    <span class="code-string">'Firebase'</span>
+                                    <span class="code-string">'MySQL'</span>
+                                    ],
+                                </div>
+                                <div class="code-line indent">
+                                    <span class="code-property">passion</span>: 
+                                    <span class="code-string">'Full Stack Development'</span>
+                                </div>
+                                <div class="code-line">};</div>
+                            </div>
+                        </div>
+                        <!-- floating icons moved to skills section -->
+                    </div>
+                </div>
+            </div>
+            <div class="hero-portrait" aria-hidden="true">
+                <div class="profile-frame">
+                    <span class="profile-glow"></span>
+                    <img src="images/profile.jpg" alt="Portrait of Zain Tahir" class="profile-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container py-4">
+        <p style="width: 70%;margin-left: 5%;">Hi, I'm Zain — a passionate  Web Developer and Software Engineer. I have a solid foundation in HTML, CSS, Bootstrap, and JavaScript, and I'm constantly working on improving and expanding my knowledge. I'm all about creating clean, responsive, and user-friendly web experiences, and I'm excited to keep growing in this ever-evolving field.</p>
+        <button style="margin-left: 5%;margin-bottom: 5%;" class="about-btn"><a class="text-decoration-none text-reset fs-5" href="#about">About Me</a></button>
+    </section>
+    
+    <section id="education" class="education-section" data-aos="fade-up">
+        <div class="education-wrapper">
+            <div class="education-timeline">
+                <div class="timeline-icon">
+                    <i class="fa-solid fa-book"></i>
+                </div>
+                <div class="timeline-line">
+                    <span class="timeline-dot"></span>
+                </div>
+            </div>
+            <div class="education-card">
+                <h2 class="education-heading">Education</h2>
+                <h3 class="education-institution">University of the Punjab</h3>
+                <div class="education-duration">2021 — 2025</div>
+                <p class="education-degree">BS Software Engineering</p>
+                <p class="education-focus">Focus on core subjects: C++, Object-Oriented Programming, Data Structures &amp; Algorithms, SQL, Web Technologies, Software Requirement Engineering, and Software Quality Assurance.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills container-fluid">
+        <h2>My Skills</h2>
+        <!-- Decorative animated skill icons -->
+        <div class="skills-icons" aria-hidden="true">
+            <i class="fab fa-html5 skills-floating-icon s-html" title="HTML5"></i>
+            <i class="fab fa-css3-alt skills-floating-icon s-css" title="CSS3"></i>
+            <i class="fab fa-bootstrap skills-floating-icon s-bootstrap" title="Bootstrap"></i>
+            <i class="fas fa-wind skills-floating-icon s-tailwind" title="Tailwind CSS"></i>
+            <i class="fab fa-js skills-floating-icon s-js" title="JavaScript"></i>
+            <i class="fab fa-react skills-floating-icon s-react" title="React"></i>
+            <i class="fab fa-node-js skills-floating-icon s-node" title="Node.js"></i>
+            <i class="fas fa-leaf skills-floating-icon s-mongo" title="MongoDB"></i>
+            <i class="fas fa-fire skills-floating-icon s-firebase" title="Firebase"></i>
+            <i class="fas fa-cloud skills-floating-icon s-supabase" title="Supabase"></i>
+            <i class="fas fa-database skills-floating-icon s-mysql" title="MySQL"></i>
+        </div>
+        <div class="skills-grid">
+            <div class="modern-skill-card" data-skill="html">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fa-brands fa-html5 skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">HTML5</h3>
+                        <p class="skill-level">Intermediate</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="75"></div>
+                            <span class="progress-text">75%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">Semantic HTML</span>
+                            <span class="tag">Accessibility</span>
+                            <span class="tag">SEO</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>I am proficient in HTML, the backbone of web development, and possess a strong understanding of its fundamental concepts. I have hands-on experience creating structured, semantic, and accessible web pages.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-skill-card" data-skill="css">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fa-brands fa-css3-alt skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">CSS3</h3>
+                        <p class="skill-level">Intermediate</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="80"></div>
+                            <span class="progress-text">80%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">Flexbox</span>
+                            <span class="tag">Grid</span>
+                            <span class="tag">Animations</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>As an intermediate CSS developer, I possess a solid understanding of core styling concepts, including responsive design, layout techniques, and modern CSS features.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-skill-card" data-skill="javascript">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fa-brands fa-js skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">JavaScript</h3>
+                        <p class="skill-level">Intermediate</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="70"></div>
+                            <span class="progress-text">70%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">ES6+</span>
+                            <span class="tag">DOM</span>
+                            <span class="tag">APIs</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>I have proficient skills in JavaScript, including working with events, arrays, DOM manipulation, and functions to build interactive and dynamic web applications.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-skill-card" data-skill="bootstrap">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fa-brands fa-bootstrap skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Bootstrap</h3>
+                        <p class="skill-level">Intermediate</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="85"></div>
+                            <span class="progress-text">85%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">Grid System</span>
+                            <span class="tag">Components</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>I have intermediate skills in Bootstrap, including creating responsive layouts, utilizing the grid system, and leveraging utility classes for modern interfaces.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-skill-card" data-skill="development">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fa-solid fa-laptop-code skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Software Development</h3>
+                        <p class="skill-level">Intermediate</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="78"></div>
+                            <span class="progress-text">78%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">Git</span>
+                            <span class="tag">Testing</span>
+                            <span class="tag">Debugging</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>I build reliable software with a focus on clean code, version control, problem solving, and delivering features end-to-end with best practices.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-skill-card" data-skill="data">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fa-solid fa-database skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Data Analysis</h3>
+                        <p class="skill-level">Intermediate</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="65"></div>
+                            <span class="progress-text">65%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">Visualization</span>
+                            <span class="tag">Insights</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>I enjoy exploring data to find insights and trends. I work with data tools to clean, analyze, and visualize information with clear presentation.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-skill-card" data-skill="nodejs">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fa-brands fa-node-js skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Node.js</h3>
+                        <p class="skill-level">Beginner</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="45"></div>
+                            <span class="progress-text">45%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">Express</span>
+                            <span class="tag">APIs</span>
+                            <span class="tag">NPM</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>Learning backend development with Node.js and Express: building REST APIs, routing, middleware, and handling async operations with clean, modular code.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Added skills -->
+            <div class="modern-skill-card" data-skill="tailwind">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fas fa-wind skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Tailwind CSS</h3>
+                        <p class="skill-level">Intermediate</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="75"></div>
+                            <span class="progress-text">75%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">Utility-first</span>
+                            <span class="tag">Responsive</span>
+                            <span class="tag">Design</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>Build modern UIs rapidly using utility classes, variants, and theming.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-skill-card" data-skill="react">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fab fa-react skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">React</h3>
+                        <p class="skill-level">Intermediate</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="70"></div>
+                            <span class="progress-text">70%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">Hooks</span>
+                            <span class="tag">SPA</span>
+                            <span class="tag">Components</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>Component-driven UIs with hooks, state management, and routing.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-skill-card" data-skill="mongodb">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fas fa-leaf skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">MongoDB</h3>
+                        <p class="skill-level">Beginner</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="50"></div>
+                            <span class="progress-text">50%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">NoSQL</span>
+                            <span class="tag">Collections</span>
+                            <span class="tag">Mongoose</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>Document modeling, CRUD operations, and basic indexing.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-skill-card" data-skill="firebase">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fas fa-fire skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Firebase</h3>
+                        <p class="skill-level">Intermediate</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="68"></div>
+                            <span class="progress-text">68%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">Auth</span>
+                            <span class="tag">Firestore</span>
+                            <span class="tag">Hosting</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>Apps with authentication, real-time database, and hosting.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-skill-card" data-skill="supabase">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fas fa-cloud skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Supabase</h3>
+                        <p class="skill-level">Beginner</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="45"></div>
+                            <span class="progress-text">45%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">Postgres</span>
+                            <span class="tag">Auth</span>
+                            <span class="tag">Storage</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>Using instant APIs, auth, and storage over Postgres.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-skill-card" data-skill="mysql">
+                <div class="skill-card-inner">
+                    <div class="skill-icon-container">
+                        <i class="fas fa-database skill-icon"></i>
+                        <div class="skill-glow"></div>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">MySQL</h3>
+                        <p class="skill-level">Intermediate</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="60"></div>
+                            <span class="progress-text">60%</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">Joins</span>
+                            <span class="tag">Schemas</span>
+                        </div>
+                    </div>
+                    <div class="skill-details">
+                        <p>Designing normalized tables, writing queries, and data relations.</p>
+                        <a class="modern-btn" href="#project-sec">View Projects</a>
+                    </div>
+                </div>
+            </div>
+        </div>    
+    </section>
+    <section id="project-sec" class="projects-sec container-fluid">
+        <h2 class="text-center">My Projects</h2>
+        <div class="projects-grid">
+            <div class="modern-project-card" data-project="ai-decor">
+                <div class="project-card-inner">
+                    <div class="project-header">
+                        <div class="project-icon-container">
+                            <i class="fa-solid fa-couch project-icon"></i>
+                            <div class="project-glow"></div>
+                        </div>
+                        <div class="project-status">
+                            <span class="status-badge live">Live</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">AI Decor</h3>
+                        <p class="project-description">AI-powered interior design generator delivering personalized room concepts with instant visual inspiration.</p>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">AI/ML</span>
+                        </div>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://ai-decor-lemon.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
+                            <i class="fas fa-external-link-alt"></i>
+                            Live Demo
+                        </a>
+                        <a href="https://github.com/Zaini8500/AI-Decor" target="_blank" rel="noopener noreferrer" class="project-btn secondary">
+                            <i class="fab fa-github"></i>
+                            Code
+                        </a>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="overlay-content">
+                            <h4>Project Features</h4>
+                            <ul>
+                                <li>Smart style and palette recommendations</li>
+                                <li>AI-generated room mockups</li>
+                                <li>Responsive gallery previews</li>
+                                <li>Download-ready design ideas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-project-card" data-project="clinic-management">
+                <div class="project-card-inner">
+                    <div class="project-header">
+                        <div class="project-icon-container">
+                            <i class="fa-solid fa-hospital project-icon"></i>
+                            <div class="project-glow"></div>
+                        </div>
+                        <div class="project-status">
+                            <span class="status-badge live">Live</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Hospital &amp; Clinic Management</h3>
+                        <p class="project-description">Comprehensive management system for hospitals and clinics with streamlined scheduling and patient tracking.</p>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Node.js</span>
+                        </div>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://clinicmanagement-ebon.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
+                            <i class="fas fa-external-link-alt"></i>
+                            Live Demo
+                        </a>
+                        <a href="https://github.com/Zaini8500/hospial-management-system" target="_blank" rel="noopener noreferrer" class="project-btn secondary">
+                            <i class="fab fa-github"></i>
+                            Code
+                        </a>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="overlay-content">
+                            <h4>Project Features</h4>
+                            <ul>
+                                <li>Doctor &amp; patient scheduling dashboard</li>
+                                <li>Appointment status tracking</li>
+                                <li>Role-based access controls</li>
+                                <li>Responsive UI for staff &amp; admins</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modern-project-card" data-project="mern-store">
+                <div class="project-card-inner">
+                    <div class="project-header">
+                        <div class="project-icon-container">
+                            <i class="fa-solid fa-store project-icon"></i>
+                            <div class="project-glow"></div>
+                        </div>
+                        <div class="project-status">
+                            <span class="status-badge live">Live</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">MERN Store</h3>
+                        <p class="project-description">Full-stack e-commerce storefront built on the MERN stack with secure checkout and product management.</p>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                        </div>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://mern-store-gold.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
+                            <i class="fas fa-external-link-alt"></i>
+                            Live Demo
+                        </a>
+                        <a href="https://github.com/Zaini8500/MERN-STORE" target="_blank" rel="noopener noreferrer" class="project-btn secondary">
+                            <i class="fab fa-github"></i>
+                            Code
+                        </a>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="overlay-content">
+                            <h4>Project Features</h4>
+                            <ul>
+                                <li>Dynamic product catalog &amp; search</li>
+                                <li>User authentication &amp; cart flow</li>
+                                <li>Secure checkout integration</li>
+                                <li>Admin product management tools</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" class="resume-cta container" data-aos="fade-up">
+        <div class="resume-card">
+            <div class="resume-text">
+                <h2>Resume</h2>
+                <p>Download my latest resume to explore my skills, experience, and projects in detail.</p>
+            </div>
+            <div class="resume-actions">
+                <a class="resume-btn primary" href="resume/MY%20CV.pdf" download>
+                    <i class="fa-solid fa-download"></i>
+                    Download Resume
+                </a>
+                <a class="resume-btn secondary" href="resume/MY%20CV.pdf" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-regular fa-file-pdf"></i>
+                    View Online
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact-sec" class="contact-sec py-5" data-aos="fade-up">
+        <h1 class="mb-4">Get In Touch</h1>
+        <div class="contact-body d-flex flex-wrap justify-content-center gap-4">
+             <div class="contact-card p-4 text-center" data-aos="zoom-in" data-aos-delay="100">
+                 <h2>Social Media Contacts:</h2>
+                 <a class="icon-btn" href="https://www.linkedin.com/in/zaintahir8500/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+                 <a class="icon-btn" href="https://www.instagram.com/_zain_tahir_?igsh=MTd5Z3F1MmR2ZWQ0MA==" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                 <a class="icon-btn" href="https://github.com/Zaini8500" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                 <a class="icon-btn" href="mailto:zaintahir7000@gmail.com" title="Email Zain"><i class="fa-solid fa-envelope"></i></a>
+              </div>
+              <div class="contact-card p-4 text-center" data-aos="zoom-in" data-aos-delay="200">
+                 <h2>Phone Numbers:</h2>
+                        <a class="contact-phone" href="https://wa.me/923170772807" target="_blank" rel="noopener noreferrer"><i style="margin-right: 10px;" class="fa-solid fa-phone"></i>0317-0772807</a>
+
+                <a class="contact-phone" href="https://wa.me/923078508500" target="_blank" rel="noopener noreferrer"><i style="margin-right: 10px;" class="fa-solid fa-phone"></i>0307850-8500</a>
+              </div>
+              <!-- Contact Form Card -->
+              <div class="contact-card p-4" data-aos="zoom-in" data-aos-delay="300">
+                <h2 class="text-center mb-3">Send a Message</h2>
+                <form class="contact-form" action="https://formsubmit.co/zaintahir7000@gmail.com" method="POST" novalidate>
+                  <!-- FormSubmit options -->
+                  <input type="hidden" name="_captcha" value="false">
+                  <input type="hidden" name="_subject" value="New message from portfolio contact form">
+                  <input type="hidden" name="_template" value="table">
+                  <input type="hidden" name="_autoresponse" value="Thanks for reaching out! I received your message and will reply soon.">
+                  <input type="hidden" name="_timeout" value="5"> 
+                  <!-- Honeypot to reduce spam bots -->
+                  <input type="text" name="_honey" style="display:none">
+
+                  <div class="mb-3">
+                    <label for="name" class="form-label">Name</label>
+                    <input id="name" name="name" type="text" class="form-control" placeholder="Your full name" aria-label="Your full name" required>
+                  </div>
+                  <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input id="email" name="email" type="email" class="form-control" placeholder="your@email.com" aria-label="Your email" required>
+                  </div>
+                  <div class="mb-3">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea id="message" name="message" rows="4" class="form-control" placeholder="Write your message..." aria-label="Your message" required></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary w-100" data-sending-text="Sending...">Send</button>
+                  <div class="mt-3 alert d-none" role="alert" id="contact-alert" aria-live="polite"></div>
+                </form>
+              </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@^2.3.4/dist/aos.js"></script>
+    <!-- anime.js for richer, programmatic animations -->
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
+    <script src="pf.js"></script>
+</body>
+</html>
